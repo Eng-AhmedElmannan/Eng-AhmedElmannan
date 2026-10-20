@@ -20,7 +20,7 @@
 
 ## About
 
-I architect and ship enterprise-grade multi-tenant SaaS platforms for the Saudi and Gulf market — alone.
+I architect and ship enterprise-grade multi-tenant SaaS platforms for the Saudi and Gulf market.
 
 Every platform I build is designed for compliance from day one: cryptographic tenant isolation, regulatory integration (ZATCA Phase 2, PDPL, MOJ court taxonomy), AI-augmented workflows, and immutable production governance. The platforms under this profile are not prototypes. They carry production workloads for law firms operating in an environment where uptime, data integrity, and regulatory compliance are non-negotiable.
 
