@@ -10,7 +10,7 @@
 [![AI](https://img.shields.io/badge/AI-Custom%20AI%20%7C%20pgvector%20RAG-10b981?style=flat-square)](https://github.com/Eng-AhmedElmannan)
 [![Vision](https://img.shields.io/badge/Vision-Saudi%20Vision%202030-dc2626?style=flat-square)](https://github.com/Eng-AhmedElmannan)
 
-[![Circle AI](https://img.shields.io/badge/circleai.sa-000000?style=flat-square)](https://circleai.sa)
+[![CircleAI](https://img.shields.io/badge/circleai.sa-000000?style=flat-square)](https://circleai.sa)
 [![CircleLaw](https://img.shields.io/badge/law.circleai.sa-Live-000000?style=flat-square)](https://law.circleai.sa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-ata-elmannan-8a11a9238)
 
@@ -28,7 +28,7 @@ Every platform I build is designed for compliance from day one: cryptographic te
 
 ---
 
-## The Circle AI Ecosystem
+## The CircleAI Ecosystem
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -75,7 +75,7 @@ Every platform I build is designed for compliance from day one: cryptographic te
 
 ---
 
-## Circle AI Platform Suite
+## CircleAI Platform Suite
 
 *The CircleLaw multi-tenant engine, productized into adjacent verticals — one architecture, multiple domains:*
 
@@ -128,7 +128,7 @@ In legal, HR, and financial domains, AI is a decision-support instrument. Autono
 
 ## Saudi & Gulf Market Focus
 
-The Circle AI platforms are architected for the regulatory and cultural context of Saudi Arabia and the GCC:
+The CircleAI platforms are architected for the regulatory and cultural context of Saudi Arabia and the GCC:
 
 - **Arabic-first UX** — RTL layout, Arabic error messages, Hijri + Gregorian dual-calendar with automated deadline enforcement
 - **ZATCA Phase 2** — Full e-invoicing compliance with cryptographic signing (XAdES-BES) and FATOORA integration, live in production
@@ -182,7 +182,7 @@ I engage with organisations seeking to:
 
 ---
 
-*Circle AI — Engineering enterprise-grade software for the Saudi market.*
+*CircleAI — Engineering enterprise-grade software for the Saudi market.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Eng--AhmedElmannan-181717?style=for-the-badge&logo=github)](https://github.com/Eng-AhmedElmannan)
 
